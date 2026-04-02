@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Inventory App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>🏠 Inventory</h1>
+            <div class="bell" onclick="toggleNotifications()">
+                🔔 <span id="count">0</span>
+            </div>
+        </div>
+
+        <!-- Dashboard -->
+        <div class="stats">
+            <p>Total: <span id="total">0</span></p>
+            <p>Expiring: <span id="expiring">0</span></p>
+        </div>
+
+        <!-- Search -->
+        <input type="text" id="search" placeholder="Search..." onkeyup="searchItem()">
+
+        <!-- Form -->
+        <input type="text" id="name" placeholder="Item Name">
+        <input type="number" id="qty" placeholder="Quantity">
+        <input type="date" id="expiry">
+
+        <select id="category">
+            <option value="Food">Food</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <button onclick="addItem()">Add Item</button>
+
+        <h3>Your Items</h3>
+        <ul id="list"></ul>
+
+    </div>
+
+    <!-- Notifications -->
+    <div id="notifications" class="notifications"></div>
+
+    <!-- Popup -->
+    <div id="popup" class="popup"></div>
+
+    <p class="footer">Developed by Tanuja Kale</p>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
